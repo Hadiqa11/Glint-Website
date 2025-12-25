@@ -1,0 +1,102 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HERO SECTION */
+.hero {
+  height: 100vh;
+  background:
+    linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+    url("https://images.unsplash.com/photo-1492724441997-5dc865305da7");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  position: relative;
+}
+
+/* NAVBAR */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 60px;
+}
+
+.logo {
+  font-size: 22px;
+  letter-spacing: 3px;
+  font-weight: bold;
+}
+
+.menu {
+  font-size: 14px;
+  letter-spacing: 2px;
+}
+
+/* HERO CONTENT */
+.content {
+  position: absolute;
+  top: 50%;
+  left: 60px;
+  transform: translateY(-50%);
+  max-width: 700px;
+}
+
+.content p {
+  font-size: 13px;
+  letter-spacing: 3px;
+  color: #aaa;
+  margin-bottom: 20px;
+}
+
+.content h1 {
+  font-size: 60px;
+  line-height: 1.2;
+  margin-bottom: 40px;
+}
+
+/* BUTTONS */
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 15px 30px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  font-size: 13px;
+  letter-spacing: 2px;
+}
+
+/* SOCIAL LINKS */
+.social {
+  position: absolute;
+  right: 40px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.social a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  margin: 15px 0;
+  font-size: 14px;
+  opacity: 0.7;
+}
+
+/* SCROLL TEXT */
+.scroll {
+  position: absolute;
+  bottom: 30px;
+  left: 60px;
+  font-size: 12px;
+  letter-spacing: 2px;
+  color: #aaa;
+}
